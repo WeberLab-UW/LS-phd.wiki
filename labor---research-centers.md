@@ -1,0 +1,39 @@
+- Labor Action Research Network -- check scholarships or grants 
+
+- Cornell ILR School and its research centers
+	- library and archives
+	- Ithaca Co-Lab https://www.ilr.cornell.edu/ithaca-co-lab
+	- https://www.ilr.cornell.edu/faculty-and-research/centers-and-institutes
+- UCLA, Berkeley, and other UC labor research centers
+	- https://irle.ucla.edu/about/links/
+	- https://laborcenter.berkeley.edu/mass-uber-lyft-ballot-proposition-would-create-subminimum-wage/
+* Center for the Study of Work, Labor and Democracy at the University of California at Santa Barbara
+* Workplace Justice Lab at Rutgers -- Andrew Wolf
+* Workers’ Rights Institute at Georgetown Law School **
+* Georgetown University’s Kalmanovitz Initiative for Labor and the Working Poor
+	- https://lhrp.georgetown.edu/ - online archives
+	- LABOR: Studies in Working-Class History - official journal of Labor and Working-Class HIstory Assn 
+* Harvard Law School’s Labor and Worklife Program
+* Harvard ctr - Labor and Just Economy
+* Chicago ILR
+* Oxford Worker Observatory
+* UMD Labor Archives
+* UW labor archives 
+
+* [Robert F. Wagner Labor Archives](https://specialcollections.library.nyu.edu/search/tamiment) at New York University
+
+* Institute for Research on Labor and Employent - UCLA
+
+* LERA -  Labor and Emp Rel Assn [LERAweb.org](https://t.co/kFTInFOxTv)
+
+
+* https://www.indl.network/
+
+* Worker Center Resource Library: https://workercenterlibrary.org/ 
+
+* Worker Institute
+
+### labor // PIT
+- Center for Technology and Society Policy (CTSP)... at berkely 
+- Georgetown 
+https://www.georgetown.edu/news/georgetown-knight-foundation-commit-30-million-to-new-institute-on-tech-policy-for-the-common-good/
