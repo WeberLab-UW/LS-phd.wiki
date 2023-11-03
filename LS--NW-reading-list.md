@@ -12,3 +12,4 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 - Suchman, L. (1993). Working relations of technology production and use. Computer Supported Cooperative Work, 2(1–2), 21–39. https://doi.org/10.1007/BF00749282
 - Karl Weick. *Sensemaking in Organizations*. [?]
 - Kelly, L. (2022). Re-politicising the future of work: Automation anxieties, universal basic income, and the end of techno-optimism. Journal of Sociology, 0(0). https://doi.org/10.1177/14407833221128999
+- Confessions of a Union-Buster
