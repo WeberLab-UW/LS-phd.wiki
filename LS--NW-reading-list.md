@@ -13,3 +13,7 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 - Karl Weick. *Sensemaking in Organizations*. [?]
 - Kelly, L. (2022). Re-politicising the future of work: Automation anxieties, universal basic income, and the end of techno-optimism. Journal of Sociology, 0(0). https://doi.org/10.1177/14407833221128999
 - Confessions of a Union-Buster
+
+
+----
+- https://www.taylorfrancis.com/books/mono/10.4324/9780203299951/semantic-turn-klaus-krippendorff
