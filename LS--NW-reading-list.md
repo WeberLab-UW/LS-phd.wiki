@@ -3,6 +3,7 @@ This is a centralized list of [most of the] articles & books we've discussed rea
 - Baronov 
 - Gerring, J. (2006). Case Study Research: Principles and Practices.
 - John Searle - the social construction of reality
+- Richard Feldman - Epistemology
 - nancy van house - information studies and STS
 - christine halverson - what do theories do / cscw 
 - sawyer & jarrahi. [Sociotechnical approaches to the study of Information
