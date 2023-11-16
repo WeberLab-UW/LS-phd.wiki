@@ -1,6 +1,6 @@
-- drc survey paper ... real deadline
-- case data paper .... real deadline
-- net bargaining paper
-- plat organizing paper
-- RSR paper
-- data leg 
+- DRC survey paper -> end of fall quarter 
+- DRC case data paper -> end of fall quarter
+- Plat organizing paper -> abstract due to WES in January
+- RSR paper -> [winter quarter]
+- Net bargaining paper
+- Data reporting in legislation -> end of spring quarter 
