@@ -3,7 +3,6 @@
 - DRC case data paper - BITS-Research/DRC#32 -> end of fall quarter
 - Plat organizing paper - https://github.com/BITS-Research/DRC/issues/33 -> abstract due to WES in January (alt venue is NTWE)
 - RSR paper -> [winter quarter]
-- Net bargaining paper
 - Data reporting in legislation -> end of spring quarter 
 
 
