@@ -1,9 +1,10 @@
 **REAL DEADLINE**
 - DRC survey paper -> end of fall quarter 
-- DRC case data paper - BITS-Research/DRC#32 -> end of fall quarter
+- DRC case data paper - BITS-Research/DRC#32 -> first draft end of fall quarter
 - Plat organizing paper - https://github.com/BITS-Research/DRC/issues/33 -> abstract due to WES in January (alt venue is NTWE)
+- Disrupting DC book review - 2024-01-12
 - RSR paper -> [winter quarter]
-- Data reporting in legislation -> end of spring quarter 
+- Data reporting in legislation -> [spring quarter] 
 
 
 ***
