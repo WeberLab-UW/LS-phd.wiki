@@ -14,6 +14,7 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 - Karl Weick. *Sensemaking in Organizations*. [?]
 - Kelly, L. (2022). Re-politicising the future of work: Automation anxieties, universal basic income, and the end of techno-optimism. Journal of Sociology, 0(0). https://doi.org/10.1177/14407833221128999
 - Confessions of a Union-Buster
+- Roger A. Pielke, Jr - The Honest Broker 
 - Sarewitz, D. (2004). How science makes environmental controversies worse. Environmental Science & Policy, 7(5), 385–403. https://doi.org/10.1016/j.envsci.2004.06.001
 
 
