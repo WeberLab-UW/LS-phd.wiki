@@ -22,7 +22,7 @@
 	- How to approach a PhD program
 	- Writing & authorship
 	- Meeting expectations and structure
-        - see also: https://docs.google.com/document/d/1YiiDsfpiolpXjUTj8xWrQwQQUzqrfqT9bocOpaYDrtI/edit
+- see also: https://docs.google.com/document/d/1YiiDsfpiolpXjUTj8xWrQwQQUzqrfqT9bocOpaYDrtI/edit
 - https://github.com/cogcommscience-lab/lab-docs/wiki
 	- there is a lot (too much) here - a lot of it lines up with what you've already laid out in the clinic wiki
 	- [Lab Manual](https://github.com/cogcommscience-lab/lab-docs/wiki/Lab-Manual)
