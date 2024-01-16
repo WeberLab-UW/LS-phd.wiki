@@ -23,3 +23,4 @@ Constructing Theory in the Field - https://www.routledge.com/Ethnographies-Revis
 
 ----
 - https://www.taylorfrancis.com/books/mono/10.4324/9780203299951/semantic-turn-klaus-krippendorff
+- https://nissenbaum.tech.cornell.edu/papers/The%20Concept%20of%20Handoff%20as%20a%20Model%20for%20Ethical%20Analysis%20and%20Design.pdf
