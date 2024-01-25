@@ -18,6 +18,8 @@
 **EXTERNAL**
 > - Karen Levy
 > - Katie Wells
+> - Jess Reia - https://datascience.virginia.edu/people/jess-reia
+> - Lindsay Poirier - see teaching materials - https://lindsaypoirier.github.io/teaching/
 
 **&**
 > - Meg Young
