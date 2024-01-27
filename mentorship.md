@@ -6,6 +6,7 @@
 > - Emma Spiro - research practicum - social network analysis; sociology 
 > - Nassim Parvin ? - https://faculty.washington.edu/nassimi/ 
 > - Tanu Mitra
+> - Melanie Walsh - teaching practicum?
 
 **HCDE**
 > - David Ribes - https://www.hcde.washington.edu/ribes 
