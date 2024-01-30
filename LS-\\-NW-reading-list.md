@@ -18,6 +18,7 @@ Constructing Theory in the Field - https://www.routledge.com/Ethnographies-Revis
 - Confessions of a Union-Buster
 - Roger A. Pielke, Jr - The Honest Broker 
 - Sarewitz, D. (2004). How science makes environmental controversies worse. Environmental Science & Policy, 7(5), 385–403. https://doi.org/10.1016/j.envsci.2004.06.001
+- Erving Goffmann
 
 
 
