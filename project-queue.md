@@ -16,3 +16,8 @@ https://github.com/BITS-Research/GigPlatRevisit/issues/46
 - "in defense of incrementalism" (tied to policy dataset paper)
 - ~ surveillance realism ~ (GigPlat 4 + targeted recruitment of drivers in DC / Portland OR wrt dashcams)
 - Moral injury - https://github.com/BITS-Research/GigPlatRevisit/issues/39 (Wave 4 + focus groups)
+- Privacy --- --> JULY deadline CSCW
+    - investigate w the places with camera 
+    - compare to the CSCW paper with the paper that looked at reddit threads 
+    - GP 4 plus data collection with OLS --- 
+    - https://www.cambridge.org/core/journals/data-and-policy/article/evaluating-the-tradeoff-between-privacy-public-health-safety-and-digital-security-in-a-pandemic/3659C28712DE31B743266935ECF4615C 
