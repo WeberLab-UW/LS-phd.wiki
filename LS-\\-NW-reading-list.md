@@ -19,7 +19,9 @@ Constructing Theory in the Field - https://www.routledge.com/Ethnographies-Revis
 - Roger A. Pielke, Jr - The Honest Broker 
 - Sarewitz, D. (2004). How science makes environmental controversies worse. Environmental Science & Policy, 7(5), 385–403. https://doi.org/10.1016/j.envsci.2004.06.001
 - Erving Goffmann
-
+- [Developing Grounded Theory](https://www.routledge.com/Developing-Grounded-Theory-The-Second-Generation-Revisited/Morse-Bowers-Charmaz-Clarke-Corbin-Porr-Stern/p/book/9781138049994)
+- [The Practice Turn](https://www.routledge.com/The-Practice-Turn-in-Contemporary-Theory/Knorr-Cetina-Schatzki-von-Savigny/p/book/9780415228145)
+- https://www.amazon.com/Making-Social-Science-Matter-Inquiry/dp/052177568X
 
 
 ----
