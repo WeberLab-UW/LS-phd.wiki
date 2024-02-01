@@ -36,7 +36,11 @@
 	- Interview tips
 	- Mega list of resources (I'm not sure how up to date this is): https://docs.google.com/document/d/1m7dROc2yMAX0nKl1V0qu1I_3JaLnJurn54UwBDyHFB4/edit#heading=h.aoy6hz5l1wmj
 
-
+------
+- Mad libs for writing papers
+    - Ming et al for CSCW audience
+    - IS' paper for FACCT
+    - ex. for software paper / data paper
 
 
 
