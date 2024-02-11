@@ -36,6 +36,7 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 - Confessions of a Union-Buster
 - Roger A. Pielke, Jr - The Honest Broker 
 - Sarewitz, D. (2004). How science makes environmental controversies worse. Environmental Science & Policy, 7(5), 385–403. https://doi.org/10.1016/j.envsci.2004.06.001
+- __ & Acker. The seer and the seen: Surveying Palantir’s surveillance platform
 
 ----
 - https://www.taylorfrancis.com/books/mono/10.4324/9780203299951/semantic-turn-klaus-krippendorff
