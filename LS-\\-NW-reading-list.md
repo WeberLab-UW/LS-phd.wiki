@@ -14,18 +14,22 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 - Suchman, L. (1993). Working relations of technology production and use. Computer Supported Cooperative Work, 2(1–2), 21–39. https://doi.org/10.1007/BF00749282
 - Karl Weick. *Sensemaking in Organizations*. [?]
 
-### Ethnography 
+
+### Methods
+- Baljija SK, Min K. Evaluating the effectiveness of whistleblower protection: A new index. Data & Policy. 2023;5:e28. doi:10.1017/dap.2023.20
+
+#### Ethnography 
 - Writing ethnographic fieldnotes - emerson fretz shaw - https://press.uchicago.edu/ucp/books/book/chicago/W/bo12182616.html
 - Ethnographies Revisited Constructing Theory in the Field - https://www.routledge.com/Ethnographies-Revisited-Constructing-Theory-in-the-Field/Puddephatt-Shaffir-Kleinknecht/p/book/9780415452212
 
-### Interview-based research 
+#### Interview-based research 
 - ...
 
-### Case study research 
+#### Case study research 
 - Gerring, J. (2006). Case Study Research: Principles and Practices.
 
 
-### QCR - Qualitative Comparative Research 
+#### QCR - Qualitative Comparative Research 
 - ...
 
 
