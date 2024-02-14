@@ -8,6 +8,7 @@
 > - Nassim Parvin ? - https://faculty.washington.edu/nassimi/ 
 > - Tanu Mitra
 > - Melanie Walsh - teaching practicum?
+> - Jason Young - methods
 
 **HCDE**
 > - David Ribes - https://www.hcde.washington.edu/ribes 
