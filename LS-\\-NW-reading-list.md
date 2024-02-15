@@ -21,6 +21,7 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 #### Ethnography 
 - Writing ethnographic fieldnotes - emerson fretz shaw - https://press.uchicago.edu/ucp/books/book/chicago/W/bo12182616.html
 - Ethnographies Revisited Constructing Theory in the Field - https://www.routledge.com/Ethnographies-Revisited-Constructing-Theory-in-the-Field/Puddephatt-Shaffir-Kleinknecht/p/book/9780415452212
+- Trace ethnography -- Geiger & Ribes
 
 #### Interview-based research 
 - ...
