@@ -1,12 +1,13 @@
 - Labor Action Research Network -- check scholarships or grants 
-
+- IRLE Research Centers https://irle.berkeley.edu/research-centers/ 
+    - see fellowships & other opportunities
+    - https://irle.ucla.edu/about/links/
 - Cornell ILR School and its research centers
 	- library and archives
 	- Ithaca Co-Lab https://www.ilr.cornell.edu/ithaca-co-lab
 	- https://www.ilr.cornell.edu/faculty-and-research/centers-and-institutes
         - https://www.ilr.cornell.edu/carow/carow-policy-lab 
 - UCLA, Berkeley, and other UC labor research centers
-	- https://irle.ucla.edu/about/links/
 	- https://laborcenter.berkeley.edu/mass-uber-lyft-ballot-proposition-would-create-subminimum-wage/
 * Center for the Study of Work, Labor and Democracy at the University of California at Santa Barbara
 * [Workplace Justice Lab](https://smlr.rutgers.edu/workplace-justice-lab-ru) at Rutgers -- Janice Fine, Andrew Wolf -- see other research centers at Rutgers
@@ -18,6 +19,7 @@
 * Harvard Law School’s Labor and Worklife Program
 * Harvard ctr - Labor and Just Economy
 * Chicago ILR
+* Wayne State https://labor.wayne.edu/resources
 * Oxford Worker Observatory
 * UMD Labor Archives
 * UW labor archives 
@@ -32,6 +34,7 @@
 * https://www.indl.network/
 
 * Worker Center Resource Library: https://workercenterlibrary.org/ 
+* Worker Organizing Resource and Knowledge (WORK) Center - https://www.workcenter.gov/
 
 * Worker Institute
 
