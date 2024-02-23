@@ -9,7 +9,7 @@
 	- https://irle.ucla.edu/about/links/
 	- https://laborcenter.berkeley.edu/mass-uber-lyft-ballot-proposition-would-create-subminimum-wage/
 * Center for the Study of Work, Labor and Democracy at the University of California at Santa Barbara
-* Workplace Justice Lab at Rutgers -- Andrew Wolf
+* [Workplace Justice Lab](https://smlr.rutgers.edu/workplace-justice-lab-ru) at Rutgers -- Andrew Wolf -- see other research centers at Rutgers
 * Rutgers' Labor Education Action Research Network - https://smlr.rutgers.edu/LEARN
 * Workers’ Rights Institute at Georgetown Law School **
 * Georgetown University’s Kalmanovitz Initiative for Labor and the Working Poor
