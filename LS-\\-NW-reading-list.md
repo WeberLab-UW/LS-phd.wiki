@@ -18,10 +18,13 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 ### Methods
 - Baljija SK, Min K. Evaluating the effectiveness of whistleblower protection: A new index. Data & Policy. 2023;5:e28. doi:10.1017/dap.2023.20
 
+
 #### Ethnography 
 - Writing ethnographic fieldnotes - emerson fretz shaw - https://press.uchicago.edu/ucp/books/book/chicago/W/bo12182616.html
 - Ethnographies Revisited Constructing Theory in the Field - https://www.routledge.com/Ethnographies-Revisited-Constructing-Theory-in-the-Field/Puddephatt-Shaffir-Kleinknecht/p/book/9780415452212
 - Trace ethnography -- Geiger & Ribes
+- Jenna Burrell - Invisible Users: Youth in the Internet Cafés of Urban Ghana
+- Jenna Burrell - [The Field Site as a Network: A Strategy for Locating Ethnographic Research](https://journals.sagepub.com/doi/abs/10.1177/1525822X08329699)
 
 #### Interview-based research 
 - ...
@@ -42,6 +45,7 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 - Roger A. Pielke, Jr - The Honest Broker 
 - Sarewitz, D. (2004). How science makes environmental controversies worse. Environmental Science & Policy, 7(5), 385–403. https://doi.org/10.1016/j.envsci.2004.06.001
 - __ & Acker. The seer and the seen: Surveying Palantir’s surveillance platform
+- Paul Edwards [A Vast Machine: Computer Models, Climate Data, and the Politics of Global Warming](https://mitpress.mit.edu/9780262518635/a-vast-machine/)
 
 ----
 - https://www.taylorfrancis.com/books/mono/10.4324/9780203299951/semantic-turn-klaus-krippendorff
