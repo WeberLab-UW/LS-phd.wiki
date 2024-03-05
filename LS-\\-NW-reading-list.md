@@ -24,7 +24,9 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 - Ethnographies Revisited Constructing Theory in the Field - https://www.routledge.com/Ethnographies-Revisited-Constructing-Theory-in-the-Field/Puddephatt-Shaffir-Kleinknecht/p/book/9780415452212
 - Trace ethnography -- Geiger & Ribes
 - Jenna Burrell - Invisible Users: Youth in the Internet Cafés of Urban Ghana
-- Jenna Burrell - [The Field Site as a Network: A Strategy for Locating Ethnographic Research](https://journals.sagepub.com/doi/abs/10.1177/1525822X08329699)
+- Burrell, J. (2009). The Field Site as a Network: A Strategy for Locating Ethnographic Research. Field Methods, 21(2), 181-199. https://doi.org/10.1177/1525822X08329699
+- Christine Hine - [Virtual Ethnography: Modes, Varieties, Affordances](https://books.google.com/books?hl=en&lr=&id=EeMKURpicCgC&oi=fnd&pg=PA257&dq=christine+hine&ots=3BK3xhD65-&sig=JcczhgnY_uJQJS8XnEDtjX-6710#v=onepage&q=christine%20hine&f=false)
+- Hine, C. (2007). Multi-sited Ethnography as a Middle Range Methodology for Contemporary STS. Science, Technology, & Human Values, 32(6), 652-671. https://doi.org/10.1177/0162243907303598
 
 #### Interview-based research 
 - ...
