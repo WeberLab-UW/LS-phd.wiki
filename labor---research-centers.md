@@ -23,6 +23,7 @@
 * Oxford Worker Observatory
 * UMD Labor Archives
 * UW labor archives 
+* UMass Boston James Green Memorial Library https://www.librarycat.org/lib/laborResourceCenter
 
 * [Robert F. Wagner Labor Archives](https://specialcollections.library.nyu.edu/search/tamiment) at New York University
 
