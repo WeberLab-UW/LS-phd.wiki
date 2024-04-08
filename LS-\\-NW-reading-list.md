@@ -50,6 +50,15 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 - __ & Acker. The seer and the seen: Surveying Palantir’s surveillance platform
 - Paul Edwards [A Vast Machine: Computer Models, Climate Data, and the Politics of Global Warming](https://mitpress.mit.edu/9780262518635/a-vast-machine/)
 
+
+### Policy
+- Sabatier, P. A. (Ed.). (2007). _Theories of the policy process_ (2nd ed). Westview Press.
+- [Closing the enforcement gap](https://www.degruyter.com/document/doi/10.3138/9781487534042/html)
+
+### Activism
+- The Dynamics of Diffusion. -- Givan, R. K., Roberts, K. M., & Soule, S. A. (2010). The diffusion of social movements : actors, mechanisms, and political effects. Cambridge University Press.
+
+
 ----
 - https://www.taylorfrancis.com/books/mono/10.4324/9780203299951/semantic-turn-klaus-krippendorff
 - https://nissenbaum.tech.cornell.edu/papers/The%20Concept%20of%20Handoff%20as%20a%20Model%20for%20Ethical%20Analysis%20and%20Design.pdf
