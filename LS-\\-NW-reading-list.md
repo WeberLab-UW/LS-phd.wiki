@@ -58,6 +58,9 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 ### Activism
 - The Dynamics of Diffusion. -- Givan, R. K., Roberts, K. M., & Soule, S. A. (2010). The diffusion of social movements : actors, mechanisms, and political effects. Cambridge University Press.
 
+### (Data gov)
+- Pidoux, J., Dehaye, P.-O., & Gursky, J. (2024). Governing work through personal data: The case of Uber drivers in Geneva. First Monday, 29(2). https://doi.org/10.5210/fm.v29i2.13576
+
 
 ----
 - https://www.taylorfrancis.com/books/mono/10.4324/9780203299951/semantic-turn-klaus-krippendorff
