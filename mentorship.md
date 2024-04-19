@@ -24,6 +24,7 @@
 > - Jess Reia - https://datascience.virginia.edu/people/jess-reia
 > - Lindsay Poirier - see teaching materials - https://lindsaypoirier.github.io/teaching/
 > - Bryce Newell - https://journalism.uoregon.edu/directory/faculty-and-staff/all/bcnewell
+> - [Robert Bruno](https://ler.illinois.edu/directory/robert-bruno/) - UIUC LER ((not for committee, but long term))
 > - https://ericblanc.org/selected-writings-and-media/
 
 **&**
