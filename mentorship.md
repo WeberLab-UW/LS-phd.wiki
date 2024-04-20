@@ -26,6 +26,7 @@
 > - Bryce Newell - https://journalism.uoregon.edu/directory/faculty-and-staff/all/bcnewell
 > - [Robert Bruno](https://ler.illinois.edu/directory/robert-bruno/) - UIUC LER ((not for committee, but long term))
 > - https://ericblanc.org/selected-writings-and-media/
+> - https://www.oii.ox.ac.uk/people/profiles/alex-j-wood/
 
 **&**
 > - Meg Young
