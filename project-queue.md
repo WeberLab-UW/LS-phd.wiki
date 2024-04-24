@@ -1,10 +1,9 @@
 **REAL DEADLINE**
-- DRC survey paper -> end of fall quarter 
-- DRC case data paper - BITS-Research/DRC#32 -> first draft end of fall quarter
-- Plat organizing paper - https://github.com/BITS-Research/DRC/issues/33 -> abstract due to WES in January (alt venue is NTWE)
-- Disrupting DC book review - 2024-01-12
+- DRC survey paper -> mid-April 
+- DRC case data paper - BITS-Research/DRC#32 -> first draft end of fall quarter [?]
+- Plat organizing paper - https://github.com/BITS-Research/DRC/issues/33 -> rejected from WES special issue - (alt venue is NTWE)
 - RSR paper -> [winter quarter]
-- Data reporting in legislation -> [spring quarter] 
+- Data reporting in legislation -> Spring Q 
 
 
 ***
@@ -13,8 +12,8 @@
 https://github.com/BITS-Research/GigPlatRevisit/issues/46
 - Journal of Info Policy - Policy sentiment Journal of Info Policy - Policy sentiment  BITS-Research/GigPlatRevisit#41
 - Fare Fair systematic review
-- "in defense of incrementalism" (tied to policy dataset paper)
-- ~ surveillance realism ~ (GigPlat 4 + targeted recruitment of drivers in DC / Portland OR wrt dashcams)
+- "in defense of incrementalism" idea (tied to policy dataset paper)
+- ~ surveillance realism ~ (GigPlat 4 + targeted recruitment of drivers in DC / Portland OR wrt dashcams) - [3/4 draft](https://docs.google.com/document/d/1ASP_vztcJAMbWr6LPfEAhiZSK2hYLEyDbe01caXd39Y/edit)
 - Moral injury - https://github.com/BITS-Research/GigPlatRevisit/issues/39 (Wave 4 + focus groups)
 - Privacy --- --> JULY deadline CSCW
     - investigate w the places with camera 
