@@ -1,7 +1,7 @@
 **REAL DEADLINE**
 - DRC survey paper -> mid-April 
 - DRC case data paper - BITS-Research/DRC#32 -> first draft end of fall quarter [?]
-- Plat organizing paper - https://github.com/BITS-Research/DRC/issues/33 -> rejected from WES special issue - (alt venue is NTWE)
+- Plat organizing paper - https://github.com/BITS-Research/DRC/issues/33 -> rejected from WES special issue - (alt venue is NTWE or [Brit. Journal of IR](https://onlinelibrary.wiley.com/pb-assets/assets/14678543/cfp/BJIR-CFP-Technological-Change-Power-and-Work-1710467358137.pdf) - abstracts due July 
 - RSR paper -> [winter quarter]
 - Data reporting in legislation -> Spring Q 
 
