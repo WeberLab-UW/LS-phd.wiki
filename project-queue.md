@@ -1,15 +1,16 @@
 **REAL DEADLINE**
-- DRC survey paper -> mid-April 
-- DRC case data paper - BITS-Research/DRC#32 -> first draft end of fall quarter [?]
+- DRC survey paper -> submit to PLOS by mid-April 
+- [?] DRC case data paper - BITS-Research/DRC#32 -> first draft
+- https://github.com/BITS-Research/GigPlatRevisit/issues/46 - revise & submit by end of May
 - Plat organizing paper - https://github.com/BITS-Research/DRC/issues/33 -> rejected from WES special issue - (alt venue is NTWE or [Brit. Journal of IR](https://onlinelibrary.wiley.com/pb-assets/assets/14678543/cfp/BJIR-CFP-Technological-Change-Power-and-Work-1710467358137.pdf) - abstracts due July 
 - RSR paper -> [winter quarter]
-- Data reporting in legislation -> Spring Q 
+- Data reporting in legislation -> end of Spring Q 
+- Submit article to the Conversation - Revise draft - Week 6 (05/01)
 
 
 ***
 **DEADLINE TBD**
-- Network bargaining - GP focus groups, interviews
-https://github.com/BITS-Research/GigPlatRevisit/issues/46
+- [Network bargaining](https://github.com/orgs/PugetSoundClinic-PIT/projects/4/views/2?pane=issue&itemId=33496708) - GP focus groups, interviews
 - Journal of Info Policy - Policy sentiment Journal of Info Policy - Policy sentiment  BITS-Research/GigPlatRevisit#41
 - Fare Fair systematic review
 - "in defense of incrementalism" idea (tied to policy dataset paper)
