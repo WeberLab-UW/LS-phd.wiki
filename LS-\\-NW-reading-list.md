@@ -46,6 +46,8 @@ Systems](https://ischool.syr.edu/wp-content/uploads/2020/06/sociotechnical20chap
 - Kelly, L. (2024). Supermarket ‘dark jobs’ and rapid grocery delivery: Transformations in labour, technology and logistics. New Media & Society, 26(3), 1227–1248. https://doi.org/10.1177/14614448231201641
 - Kelly, L. (2022). Re-politicising the future of work: Automation anxieties, universal basic income, and the end of techno-optimism. Journal of Sociology, 0(0). https://doi.org/10.1177/14407833221128999
 - Confessions of a Union-Buster
+- Colclough, C. J. (2022). Righting the Wrong: Putting Workers’ Data Rights Firmly on the Table. In M. Graham & F. Ferrari (Eds.), Digital Work in the Planetary Market (pp. 291–302). The MIT Press. https://doi.org/10.7551/mitpress/13835.003.0023
+
 
 ### Policy
 - Sabatier, P. A. (Ed.). (2007). _Theories of the policy process_ (2nd ed). Westview Press.
