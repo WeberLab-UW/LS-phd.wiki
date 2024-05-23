@@ -22,6 +22,7 @@
 > - Karen Levy
 > - Katie Wells
 > - Jess Reia - https://datascience.virginia.edu/people/jess-reia
+> - Aaron Shapiro 
 > - Lindsay Poirier - see teaching materials - https://lindsaypoirier.github.io/teaching/
 > - Bryce Newell - https://journalism.uoregon.edu/directory/faculty-and-staff/all/bcnewell
 > - [Robert Bruno](https://ler.illinois.edu/directory/robert-bruno/) - UIUC LER ((not for committee, but long term))
