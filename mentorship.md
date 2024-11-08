@@ -1,5 +1,4 @@
 **TECH POLICY** 
-> - Ryan Calo, ...? - https://techpolicylab.uw.edu/about/#our-people - (subject expertise)
 > - Liz Ford - https://www.law.uw.edu/academics/experiential-learning/clinics/workers-rights
 
 **INFO**
