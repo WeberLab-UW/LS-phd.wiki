@@ -2,6 +2,7 @@
 - IRLE Research Centers https://irle.berkeley.edu/research-centers/ 
     - see fellowships & other opportunities
     - https://irle.ucla.edu/about/links/
+    - IRLE Strategic Research Lab
 - Cornell ILR School and its research centers
 	- library and archives
 	- Ithaca Co-Lab https://www.ilr.cornell.edu/ithaca-co-lab
